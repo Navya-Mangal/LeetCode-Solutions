@@ -16,6 +16,11 @@ This repository contains my solutions to LeetCode problems, implemented in **C++
 - Basic Programming
 - More topics will be added as I progress.
 
+## 📝 Problems Solved
+
+| Problem No. | Problem Name | Difficulty | Topic | Solution |
+|---|---|---|---|---|
+| 3894 | Traffic Signal Color | Easy | Basic Programming | [View Code](Basic-Programming/Traffic_Signal_Color.cpp) |
 
 ## 🎯 Goal
 
@@ -32,4 +37,3 @@ This repository is continuously updated as I solve more LeetCode problems.
 
 **Language:** C++  
 **Platform:** LeetCode
-
