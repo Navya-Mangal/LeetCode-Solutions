@@ -14,6 +14,7 @@ This repository contains my solutions to LeetCode problems, implemented in **C++
 - Sliding Window
 - Two Pointers
 - Basic Programming
+- Graph Theory
 - More topics will be added as I progress.
 
 ## 📝 Problems Solved
@@ -21,6 +22,7 @@ This repository contains my solutions to LeetCode problems, implemented in **C++
 | Problem No. | Problem Name | Difficulty | Topic | Solution |
 |---|---|---|---|---|
 | 3894 | Traffic Signal Color | Easy | Basic Programming | [View Code](Basic-Programming/Traffic_Signal_Color.cpp) |
+| 1791 | Find Center of Star Graph | Easy | Graph Theory | [View Code](Graphy-Theory/1791_Find_Center_of_Star_Graph.cpp) |
 
 ## 🎯 Goal
 
