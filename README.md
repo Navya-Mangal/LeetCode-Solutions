@@ -23,6 +23,7 @@ This repository contains my solutions to LeetCode problems, implemented in **C++
 |---|---|---|---|---|
 | 3894 | Traffic Signal Color | Easy | Basic Programming | [View Code](Basic-Programming/Traffic_Signal_Color.cpp) |
 | 1791 | Find Center of Star Graph | Easy | Graph Theory | [View Code](Graphy-Theory/1791_Find_Center_of_Star_Graph.cpp) |
+| 1796 | Second Largest Digit in a String | Easy | Strings | [View Code](Strings/Second_Largest_Digit_in_a_String.cpp) |
 
 ## 🎯 Goal
 
